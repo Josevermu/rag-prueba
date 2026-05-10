@@ -1,0 +1,12 @@
+langchain
+langchain-community
+langchain-google-genai
+langchain-chroma
+langchain-text-splitters
+chromadb
+pypdf
+python-dotenv
+scikit-learn
+matplotlib
+ragas
+datasets
